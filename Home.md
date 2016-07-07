@@ -30,6 +30,8 @@ Repository contains reservation-services, reservation-client, config-server, eur
 * hystrix-dashboard: Provide dashboard based on circuit breaker.
 * zipkin-service: Consumes span data over HTTP and writes them to a span store.
 
+For JMS we required to install apache kafka in our system and it need to be running.
+http://kafka.apache.org/documentation.html#quickstart
 
 **Note:** Configuration of services are store in config-repo
 
