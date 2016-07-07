@@ -23,7 +23,6 @@ Idea to create this repository to build a simple reservation applicatiton which 
 
 Repository contains reservation-services, reservation-client, config-server, eureka-config, hystrix-dashboard and zipkin-service
 
-### Note: Configuration of services are store in config-repo
 * reservation-services: It is our first and simple micro service.
 * reservation-client: Our micro service client.
 * config-server: To get configuration from github for each application.
@@ -32,5 +31,5 @@ Repository contains reservation-services, reservation-client, config-server, eur
 * zipkin-service: Consumes span data over HTTP and writes them to a span store.
 
 
-
+**Note:** Configuration of services are store in config-repo
 
