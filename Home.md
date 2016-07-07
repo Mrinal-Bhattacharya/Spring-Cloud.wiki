@@ -33,5 +33,11 @@ Repository contains reservation-services, reservation-client, config-server, eur
 For JMS we required to install apache kafka in our system and it need to be running.
 http://kafka.apache.org/documentation.html#quickstart
 
+For zipkin ui we need to download jar from here:
+https://raw.githubusercontent.com/joshlong/sleuth-blog/master/zipkin-web/lib/zipkin-web-all.jar
+To run: java -jar lib/zipkin-web-all.jar -zipkin.web.port=:9412 -zipkin.web.rootUrl=/ -zipkin.web.query.dest=localhost:9411
+
+
+
 **Note:** Configuration of services are store in config-repo
 
